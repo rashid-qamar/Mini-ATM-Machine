@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  text-align: center;
+}
+
+.container {
+  background: white;
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+}
+
+button {
+  margin: 5px;
+  padding: 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+body {
+  background-image: url("atm-bg.jpg");
+  background-repeat: no-repeat;  
+  background-size: cover;         /* image pura screen cover kare */
+  /*background-position: center;    /* image center me ho */
+}
+
+.menu button {
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;  /* smooth effect */
+}
+
+.menu button:hover {
+  background: linear-gradient(to right, #24c6dc,  #514a9d);
+}
+
+.menu {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  width: 300px;
+  margin: 50px auto;
+  border-radius: 10px;
+  text-align: center;
+}
